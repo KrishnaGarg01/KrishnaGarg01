@@ -1,62 +1,59 @@
-# Hi, I'm Krishna Garg 👋
+<!-- Animated Header Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:38B2AC,100:70A5FD&height=200&section=header&text=Krishna%20Garg&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20B.Tech%20Final%20Year&descAlignY=60&descSize=18" />
 
-Final-year B.Tech undergrad from Delhi NCR building **full-stack web applications** and **AI-powered tools**. I focus on clean database design, practical automation, and shipping fast using modern multi-AI workflows.
+<!-- Animated Typing Sub-header -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Apps+%26+AI+Tools;Shipping+Fast+with+Multi-AI+Workflows;PostgreSQL+%7C+MongoDB+%7C+Gemini+API+%7C+Cloudflare" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/01krishna-garg"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:01krishhnnaa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KrishnaGarg01&style=for-the-badge&color=38B2AC&label=PROFILE+VIEWS" />
+</p>
 
 ---
 
-### 🚀 Featured Projects
+### 👨‍💻 About Me
 
-- **Medical Opus** — An AI-driven symptom-matching and disease prediction app built with the **Gemini API** and German medical databases, visualizing diagnostic probabilities through interactive charts and graphs.
-- **Green-Home-India** — Full-stack web application deployed on **Cloudflare Pages**.
-- **IdeaForge** — Concept-to-execution project workspace built on GitHub.
-- **Sheets Inventory & Orders Automator** — Custom **Google Apps Script** pipeline that initializes, structures, and formats Products & Orders tracking sheets automatically.
+- 🎓 Final-year **B.Tech** undergrad from **Delhi NCR** focused on **Full-Stack Web Dev** & **AI integration**.
+- 🗄️ Strong foundation in **SQL (PostgreSQL)**, **NoSQL (MongoDB)**, **DBMS/ACID**, and **DSA**.
+- ⚡ I run a specialized **multi-AI dev pipeline**: ChatGPT *(architecture)* → DeepSeek *(research)* → Claude & Copilot *(code)* → Cursor & Lovable *(UI)* → Gemini *(APIs & visuals)*.
+- 🎤 Off-screen: graphic designer, short-form reel editor, and live stage anchor.
+
+---
+
+### 🚀 Featured Work
+
+| Project | What It Does | Core Tech |
+| :--- | :--- | :--- |
+| **🩺 Medical Lupus** | Symptom-matching & disease prediction engine using German medical databases with visual probability charts. | `Gemini API` `Data Viz` `Full-Stack` |
+| **🌿 Green-Home-India** | Production web application deployed on edge infrastructure. | `Web Dev` `Cloudflare Pages` |
+| **💡 IdeaForge** | Structured workspace for taking software concepts to execution. | `GitHub` `Full-Stack` |
+| **📊 Sheets Automator** | Automated pipeline to initialize, format, and track Products & Orders. | `Google Apps Script` `Automation` |
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Core & Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Cloud, APIs & Automation**
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-**Fundamentals:** Data Structures & Algorithms (DSA) · DBMS & ACID Design · Full-Stack Web Dev · Data QA Metrics (F1, Cohen's/Fleiss's Kappa, MCC)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,postgres,mongodb,gcp,cloudflare,github,vscode,git&theme=dark" />
+</p>
 
 ---
 
-### ⚡ My AI-Assisted Dev Workflow
+### 📊 Live GitHub Analytics
 
-I treat AI tools as a specialized pipeline rather than a single prompt box:
-- **Planning & Architecture:** ChatGPT
-- **Research & Deep Dives:** DeepSeek
-- **Coding & Pipelining:** Claude & GitHub Copilot
-- **Frontend & Rapid UI:** Cursor & Lovable
-- **Visuals & API Integration:** Gemini
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaGarg01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</p>
 
----
-
-### 🎤 Beyond Code
-
-When I'm not debugging schemas or shipping builds, I'm usually designing event posters, editing short-form reels, or live-anchoring stage events.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KrishnaGarg01&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
 ---
 
-### 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/01krishna-garg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:01krishhnnaa@gmail.com)
-
----
-
-### 📊 GitHub Stats
-
-![Krishna's GitHub stats](https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&theme=tokyonight)
+<!-- Animated Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:70A5FD,50:38B2AC,100:1A1B27&height=120&section=footer" />
