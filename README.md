@@ -1,132 +1,133 @@
-<!-- Neon Venom Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:FF007F,50:7928CA,100:00F5D4&height=210&section=header&text=KRISHNA%20GARG&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=45&desc=⚡%20FULL-STACK%20DEV%20•%20AI%20ARCHITECT%20•%20STAGE%20ANCHOR%20⚡&descAlignY=72&descSize=16" />
-
-<!-- Glitch-Style Typing Sub-header -->
+<!-- Custom Bespoke Animated HUD -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=FF007F&center=true&vCenter=true&width=750&lines=SHIPPING+AI+APPS+AT+10X+SPEED;POSTGRESQL+%2B+MONGODB+%2B+GEMINI+API;MULTI-AI+PIPELINE+OPERATOR;CODE+BY+DAY+%E2%80%A2+STAGE+MIC+BY+NIGHT" alt="Typing SVG" />
+  <img width="100%" src="./hero-hud.svg" alt="Krishna OS HUD" />
 </p>
 
-<!-- Neon Action Pills -->
+<!-- Quick-Action Command Bar -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/01krishna-garg"><img src="https://img.shields.io/badge/LINKEDIN-FF007F?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:01krishhnnaa@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-7928CA?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=KrishnaGarg01&style=for-the-badge&color=00F5D4&label=VISITORS" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF007F,50:7928CA,100:00F5D4&height=3" />
-
-### ⚡ Who's Behind The Terminal?
-
-```bash
-$ whoami
-> Krishna Garg — Final-year B.Tech undergrad from Delhi NCR.
-> I don't just write code; I wire up full-stack systems, databases, and multi-AI workflows to ship fast.
-
-$ cat ./vibe.txt
-> 🧠 Engineering: Full-Stack Web, PostgreSQL, MongoDB, DSA, Data QA Metrics
-> 🤖 AI Stack:    ChatGPT (Plan) → DeepSeek (Research) → Claude (Code) → Cursor/Lovable (UI) → Gemini (APIs)
-> 🎤 Off-Screen:  Graphic Designer, Reel Editor & Live Event Anchor
-```
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KrishnaGarg01&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+  <a href="https://www.linkedin.com/in/01krishna-garg"><img src="https://img.shields.io/badge/CONNECT_LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=111827" /></a>
+  <a href="mailto:01krishhnnaa@gmail.com"><img src="https://img.shields.io/badge/PING_EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FF007F&labelColor=111827" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KrishnaGarg01&style=for-the-badge&color=0D1117&labelColor=111827&label=UPLINKS" />
 </p>
 
 ---
 
-### 🚀 Featured Builds
+### `01 //` SYSTEM OVERVIEW
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🩺 Medical Lupus</h3>
-      <p>AI symptom-matching & disease prediction engine powered by <b>Gemini API</b> + German medical databases, rendering live diagnostic probability charts.</p>
-      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-      <img src="https://img.shields.io/badge/Data_Viz-FF007F?style=flat-square" />
-      <img src="https://img.shields.io/badge/Full--Stack-00F5D4?style=flat-square&logoColor=black" />
+    <td width="55%" valign="top">
+
+```yaml
+# krishna.config.yml
+engineer: Krishna Garg
+location: Delhi NCR, India
+status:   Final-Year B.Tech Undergrad
+
+specialties:
+  - Full-Stack Web Architecture
+  - Relational (PostgreSQL / ACID) & NoSQL (MongoDB)
+  - AI-Driven Product Engineering (Gemini API)
+  - Data QA Metrics (F1, Cohen's/Fleiss's Kappa, MCC)
+
+dual_identity:
+  day:   "Shipping databases, APIs & AI apps"
+  night: "Graphic design, reel editing & live stage anchoring"
+```
+
     </td>
-    <td width="50%" valign="top">
-      <h3>🌿 Green-Home-India</h3>
-      <p>Production full-stack web application deployed on edge infrastructure for ultra-fast load times.</p>
-      <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-      <img src="https://img.shields.io/badge/Web_Dev-7928CA?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💡 IdeaForge</h3>
-      <p>Concept-to-execution project workspace built to structure, track, and ship software builds.</p>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Architecture-FF007F?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Sheets Automator</h3>
-      <p>Custom <b>Google Apps Script</b> pipeline that auto-initializes, formats, and tracks Products & Orders spreadsheets.</p>
-      <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+    <td width="45%" valign="middle" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&bg_color=070B14&title_color=00F5D4&text_color=E6EDF3&icon_color=FF007F&border_color=1E293B" />
+      <br/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaGarg01&layout=compact&bg_color=070B14&title_color=70A5FD&text_color=E6EDF3&border_color=1E293B" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Arsenal & Stack
+### `02 //` MULTI-AI NEURAL PIPELINE
+
+> I don't use one AI for everything—I orchestrate a **5-stage multi-model pipeline** to ship production builds at 10x speed:
+
+```mermaid
+flowchart LR
+    P1["🧠 ChatGPT<br/>Architecture & Spec"] ==> P2["🔍 DeepSeek<br/>Deep Research"]
+    P2 ==> P3["⚙️ Claude + Copilot<br/>Core Logic & Pipelines"]
+    P3 ==> P4["🎨 Cursor + Lovable<br/>Frontend & UI"]
+    P4 ==> P5["✨ Gemini API<br/>Visuals & AI Engine"]
+    P5 ==> OUT(("🚀 DEPLOY"))
+
+    style P1 fill:#070B14,stroke:#00F5D4,stroke-width:2px,color:#fff
+    style P2 fill:#070B14,stroke:#70A5FD,stroke-width:2px,color:#fff
+    style P3 fill:#070B14,stroke:#FF007F,stroke-width:2px,color:#fff
+    style P4 fill:#070B14,stroke:#70A5FD,stroke-width:2px,color:#fff
+    style P5 fill:#070B14,stroke:#00F5D4,stroke-width:2px,color:#fff
+    style OUT fill:#00F5D4,stroke:#070B14,stroke-width:2px,color:#070B14
+```
+
+---
+
+### `03 //` DEPLOYED PAYLOADS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>[BUILD_01]</code> 🩺 Medical Lupus</h4>
+      <p>AI symptom-matching & disease prediction engine integrating the <b>Gemini API</b> with German medical databases to generate live diagnostic probability charts.</p>
+      <code>Gemini API</code> <code>Data Viz</code> <code>Full-Stack</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>[BUILD_02]</code> 🌿 Green-Home-India</h4>
+      <p>Full-stack web application engineered for edge-speed global delivery and clean UX.</p>
+      <code>Web Dev</code> <code>Cloudflare Pages</code> <code>GitHub</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>[BUILD_03]</code> 💡 IdeaForge</h4>
+      <p>Concept-to-execution workspace structured for rapid prototyping and shipping software builds.</p>
+      <code>Full-Stack</code> <code>System Design</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>[BUILD_04]</code> 📊 Sheets Inventory Automator</h4>
+      <p>Custom <b>Google Apps Script</b> automation that initializes, formats, and tracks Products & Orders end-to-end.</p>
+      <code>Apps Script</code> <code>n8n</code> <code>Automation</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `04 //` ARSENAL & INTERACTIVE MODULES
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,html,css,postgres,mongodb,gcp,cloudflare,github,vscode,git&theme=dark&perline=10" />
 </p>
 
-<!-- Interactive Clickable Dropdowns -->
 <details>
-  <summary><b>⚡ Click to inspect my Multi-AI Dev Pipeline</b></summary>
-  <br />
-
-```mermaid
-graph LR
-    A[🧠 ChatGPT<br/>Planning] --> B[🔍 DeepSeek<br/>Research]
-    B --> C[⚙️ Claude + Copilot<br/>Core Code]
-    C --> D[🎨 Cursor + Lovable<br/>Frontend UI]
-    D --> E[✨ Gemini API<br/>Visuals & AI]
-    E --> F((🚀 SHIP))
-
-    style A fill:#141321,stroke:#FF007F,stroke-width:2px,color:#fff
-    style B fill:#141321,stroke:#7928CA,stroke-width:2px,color:#fff
-    style C fill:#141321,stroke:#00F5D4,stroke-width:2px,color:#fff
-    style D fill:#141321,stroke:#FF007F,stroke-width:2px,color:#fff
-    style E fill:#141321,stroke:#7928CA,stroke-width:2px,color:#fff
-    style F fill:#00F5D4,stroke:#141321,stroke-width:2px,color:#141321
-```
-
+  <summary><b>🏆 [OPEN] Achievement Trophies</b></summary>
+  <br/>
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=KrishnaGarg01&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+  </p>
 </details>
 
 <details>
-  <summary><b>🎲 Click for a Random Dev Joke</b></summary>
-  <br />
+  <summary><b>🔥 [OPEN] Commit Streak & Live Waveform</b></summary>
+  <br/>
+  <p align="center">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaGarg01&bg_color=070B14&color=00F5D4&line=FF007F&point=70A5FD&area=true&hide_border=true" />
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=KrishnaGarg01&background=070B14&border=1E293B&stroke=1E293B&ring=00F5D4&fire=FF007F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F5D4&sideLabels=70A5FD&dates=8B949E" />
+  </p>
+</details>
+
+<details>
+  <summary><b>🎲 [OPEN] Terminal Easter Egg</b></summary>
+  <br/>
   <p align="center">
     <img src="https://readme-jokes.vercel.app/api?theme=radical" alt="Dev Joke" />
   </p>
 </details>
-
----
-
-### 📊 Live Telemetry
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaGarg01&theme=rogue&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaGarg01&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KrishnaGarg01&theme=radical&hide_border=true" />
-</p>
-
-<!-- Neon Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:7928CA,100:FF007F&height=120&section=footer" />
