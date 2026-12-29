@@ -1,107 +1,132 @@
-<!-- Terminal Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:0D1117&height=120&section=header&text=KRISHNA%20GARG&fontSize=42&fontColor=00F5D4&fontAlignY=45&desc=%3E_%20FULL-STACK%20ENGINEER%20%2F%2F%20AI%20SYSTEMS%20BUILDER&descAlignY=75&descSize=15&descColor=70A5FD" />
+<!-- Neon Venom Animated Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:FF007F,50:7928CA,100:00F5D4&height=210&section=header&text=KRISHNA%20GARG&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=45&desc=⚡%20FULL-STACK%20DEV%20•%20AI%20ARCHITECT%20•%20STAGE%20ANCHOR%20⚡&descAlignY=72&descSize=16" />
 
-<!-- Live Terminal Typing Prompt -->
+<!-- Glitch-Style Typing Sub-header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=720&lines=krishna%40dev%3A~%24+.%2Finit_profile.sh;--role+%22Full-Stack+Web+%2B+AI+Integration%22;--stack+%22PostgreSQL+%7C+MongoDB+%7C+Gemini+API+%7C+Cloudflare%22;--status+%22Shipping+fast+with+multi-AI+pipelines%22" alt="Terminal Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=FF007F&center=true&vCenter=true&width=750&lines=SHIPPING+AI+APPS+AT+10X+SPEED;POSTGRESQL+%2B+MONGODB+%2B+GEMINI+API;MULTI-AI+PIPELINE+OPERATOR;CODE+BY+DAY+%E2%80%A2+STAGE+MIC+BY+NIGHT" alt="Typing SVG" />
 </p>
 
+<!-- Neon Action Pills -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/01krishna-garg"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=161B22" /></a>
-  <a href="mailto:01krishhnnaa@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=70A5FD&labelColor=161B22" /></a>
-  <img src="https://komarev.com/ghpvc/?username=KrishnaGarg01&style=for-the-badge&color=0D1117&labelColor=161B22&label=PING+COUNT" />
+  <a href="https://www.linkedin.com/in/01krishna-garg"><img src="https://img.shields.io/badge/LINKEDIN-FF007F?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:01krishhnnaa@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-7928CA?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KrishnaGarg01&style=for-the-badge&color=00F5D4&label=VISITORS" />
 </p>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF007F,50:7928CA,100:00F5D4&height=3" />
 
-### `>_` System Spec (`krishna.json`)
+### ⚡ Who's Behind The Terminal?
 
-```json
-{
-  "name": "Krishna Garg",
-  "location": "Delhi NCR, India",
-  "education": "B.Tech (Final Year)",
-  "core_focus": ["Full-Stack Web Dev", "AI-Powered Apps", "Database Architecture", "Workflow Automation"],
-  "databases": ["PostgreSQL (ACID / Relational)", "MongoDB (NoSQL)"],
-  "engineering_rigor": ["DSA", "DBMS", "Data QA Metrics (F1, Kappa, MCC)"],
-  "off_the_clock": ["Graphic Design", "Short-Form Video Editing", "Live Stage Anchoring"]
-}
+```bash
+$ whoami
+> Krishna Garg — Final-year B.Tech undergrad from Delhi NCR.
+> I don't just write code; I wire up full-stack systems, databases, and multi-AI workflows to ship fast.
+
+$ cat ./vibe.txt
+> 🧠 Engineering: Full-Stack Web, PostgreSQL, MongoDB, DSA, Data QA Metrics
+> 🤖 AI Stack:    ChatGPT (Plan) → DeepSeek (Research) → Claude (Code) → Cursor/Lovable (UI) → Gemini (APIs)
+> 🎤 Off-Screen:  Graphic Designer, Reel Editor & Live Event Anchor
 ```
 
 ---
 
-### ⚡ Multi-AI Engineering Pipeline
+### 🏆 GitHub Trophies
 
-> I treat AI models as specialized microservices in my development workflow rather than a single chat box:
-
-```mermaid
-graph LR
-    A[🧠 ChatGPT<br/>Architecture & Planning] --> B[🔍 DeepSeek<br/>Deep Research]
-    B --> C[⚙️ Claude & Copilot<br/>Core Logic & Pipelines]
-    C --> D[🎨 Cursor & Lovable<br/>Frontend & UI]
-    D --> E[✨ Gemini API<br/>Visuals & AI Integration]
-    E --> F((🚀 Production))
-
-    style A fill:#161B22,stroke:#00F5D4,stroke-width:2px,color:#fff
-    style B fill:#161B22,stroke:#70A5FD,stroke-width:2px,color:#fff
-    style C fill:#161B22,stroke:#00F5D4,stroke-width:2px,color:#fff
-    style D fill:#161B22,stroke:#70A5FD,stroke-width:2px,color:#fff
-    style E fill:#161B22,stroke:#00F5D4,stroke-width:2px,color:#fff
-    style F fill:#00F5D4,stroke:#0D1117,stroke-width:2px,color:#0D1117
-```
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KrishnaGarg01&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
+</p>
 
 ---
 
-### 🛰️ Deployed & Active Builds
+### 🚀 Featured Builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🩺 Medical Lupus</h4>
-      <p>AI symptom-matching & disease prediction engine integrating the <b>Gemini API</b> with German medical databases, outputting diagnostic probability charts.</p>
-      <code>Gemini API</code> <code>Data Viz</code> <code>Full-Stack</code>
+      <h3>🩺 Medical Lupus</h3>
+      <p>AI symptom-matching & disease prediction engine powered by <b>Gemini API</b> + German medical databases, rendering live diagnostic probability charts.</p>
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/Data_Viz-FF007F?style=flat-square" />
+      <img src="https://img.shields.io/badge/Full--Stack-00F5D4?style=flat-square&logoColor=black" />
     </td>
     <td width="50%" valign="top">
-      <h4>🌿 Green-Home-India</h4>
-      <p>Production full-stack web application engineered for fast global delivery on edge infrastructure.</p>
-      <code>Web Dev</code> <code>Cloudflare Pages</code> <code>GitHub</code>
+      <h3>🌿 Green-Home-India</h3>
+      <p>Production full-stack web application deployed on edge infrastructure for ultra-fast load times.</p>
+      <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <img src="https://img.shields.io/badge/Web_Dev-7928CA?style=flat-square" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>💡 IdeaForge</h4>
-      <p>Concept-to-execution project workspace designed for structuring and shipping software builds.</p>
-      <code>Full-Stack</code> <code>Architecture</code>
+      <h3>💡 IdeaForge</h3>
+      <p>Concept-to-execution project workspace built to structure, track, and ship software builds.</p>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/Architecture-FF007F?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>📊 Sheets Inventory Automator</h4>
-      <p>Custom <b>Google Apps Script</b> automation that initializes, formats, and tracks Products & Orders spreadsheets end-to-end.</p>
-      <code>Apps Script</code> <code>Automation</code> <code>n8n</code>
+      <h3>📊 Sheets Automator</h3>
+      <p>Custom <b>Google Apps Script</b> pipeline that auto-initializes, formats, and tracks Products & Orders spreadsheets.</p>
+      <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech Matrix
+### 🛠️ Arsenal & Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,html,css,postgres,mongodb,gcp,cloudflare,github,vscode,git&theme=dark&perline=10" />
 </p>
 
+<!-- Interactive Clickable Dropdowns -->
+<details>
+  <summary><b>⚡ Click to inspect my Multi-AI Dev Pipeline</b></summary>
+  <br />
+
+```mermaid
+graph LR
+    A[🧠 ChatGPT<br/>Planning] --> B[🔍 DeepSeek<br/>Research]
+    B --> C[⚙️ Claude + Copilot<br/>Core Code]
+    C --> D[🎨 Cursor + Lovable<br/>Frontend UI]
+    D --> E[✨ Gemini API<br/>Visuals & AI]
+    E --> F((🚀 SHIP))
+
+    style A fill:#141321,stroke:#FF007F,stroke-width:2px,color:#fff
+    style B fill:#141321,stroke:#7928CA,stroke-width:2px,color:#fff
+    style C fill:#141321,stroke:#00F5D4,stroke-width:2px,color:#fff
+    style D fill:#141321,stroke:#FF007F,stroke-width:2px,color:#fff
+    style E fill:#141321,stroke:#7928CA,stroke-width:2px,color:#fff
+    style F fill:#00F5D4,stroke:#141321,stroke-width:2px,color:#141321
+```
+
+</details>
+
+<details>
+  <summary><b>🎲 Click for a Random Dev Joke</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://readme-jokes.vercel.app/api?theme=radical" alt="Dev Joke" />
+  </p>
+</details>
+
 ---
 
-### 📈 Telemetry & Live Activity
+### 📊 Live Telemetry
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaGarg01&bg_color=0D1117&color=00F5D4&line=70A5FD&point=00F5D4&area=true&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishnaGarg01&theme=rogue&hide_border=true&area=true" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9&icon_color=70A5FD&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaGarg01&layout=compact&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KrishnaGarg01&show_icons=true&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaGarg01&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KrishnaGarg01&background=0D1117&border=161B22&stroke=161B22&ring=00F5D4&fire=70A5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F5D4&sideLabels=70A5FD&dates=8B949E" />
+  <img src="https://streak-stats.demolab.com?user=KrishnaGarg01&theme=radical&hide_border=true" />
 </p>
+
+<!-- Neon Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:7928CA,100:FF007F&height=120&section=footer" />
